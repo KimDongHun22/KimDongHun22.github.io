@@ -4,9 +4,8 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.cuttingmonsterblock.game",
-      "sha256_cert_fingerprints": [
-        "DB:FA:FC:76:1E:FE:8E:B1:0C:F9:9B:CF:9F:4D:9C:D4:5B:9B:A3:93:7A:28:FE:09:C7:5C:92:0A:00:63:95:98"
-      ]
+      "sha256_cert_fingerprints":
+        ["4E:D3:01:5F:82:23:DD:0E:05:67:35:7B:F6:12:FC:16:62:DA:A4:70:B7:99:AE:D4:0C:F9:C4:FD:89:DB:FE:C8"]
     }
   }
 ]
